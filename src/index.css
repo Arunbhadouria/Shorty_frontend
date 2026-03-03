@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-primary: #ee4824;
+  /* Bitly Orange */
+  --color-brand-secondary: #27313d;
+  /* Bitly Dark Blue */
+  --color-brand-accent: #00add8;
+  /* Bitly Cyan */
+  --color-bg-base: #0b1117;
+  /* Darker professional navy */
+  --color-bg-card: #161f27;
+  /* Slightly lighter card */
+  --color-text-primary: #f8fafc;
+  /* Slate 50 */
+  --color-text-secondary: #94a3b8;
+  /* Slate 400 */
+
+  --font-brand: "Inter", "Geist", system-ui, sans-serif;
+
+  --radius-xl: 0.75rem;
+  --radius-2xl: 1rem;
+
+  --shadow-glass: 0 4px 20px 0 rgba(0, 0, 0, 0.4);
+  --color-glass-bg: rgba(22, 31, 39, 0.8);
+  --color-glass-border: rgba(255, 255, 255, 0.05);
+}
+
+@layer base {
+  body {
+    background-color: var(--color-bg-base);
+    color: var(--color-text-primary);
+    font-family: var(--font-brand);
+    @apply antialiased min-h-screen selection:bg-brand-primary/30;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-bold tracking-tight;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply px-6 py-2.5 bg-brand-primary hover:bg-brand-primary/90 text-white font-medium rounded-lg transition-all duration-200 transform hover:scale-[1.02] active:scale-[0.98] shadow-lg shadow-brand-primary/20 cursor-pointer;
+  }
+
+  .btn-secondary {
+    @apply px-6 py-2.5 bg-white/10 hover:bg-white/20 text-white font-medium rounded-lg transition-all duration-200 backdrop-blur-sm border border-white/10 cursor-pointer;
+  }
+
+  .glass-card {
+    background-color: var(--color-glass-bg);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--color-glass-border);
+    box-shadow: var(--shadow-glass);
+    @apply rounded-xl;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-3 bg-white/5 border border-white/10 rounded-lg focus:outline-none focus:ring-2 focus:ring-brand-primary/50 focus:border-brand-primary transition-all duration-200 text-white;
+  }
+}
+
+/* Custom Gradients */
+.bg-gradient-mesh {
+  background-color: hsla(222, 47%, 11%, 1);
+  background-image:
+    radial-gradient(at 0% 0%, hsla(266, 83%, 64%, 0.15) 0px, transparent 50%),
+    radial-gradient(at 100% 100%, hsla(244, 49%, 49%, 0.15) 0px, transparent 50%);
+}
+
+.text-gradient {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-brand-primary to-[#ff8a65];
+}

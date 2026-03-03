@@ -1,0 +1,83 @@
+/* Styles for Dashboard and its child components */
+
+.dashboard-container {
+  padding: 30px;
+  display: flex;
+  gap: 30px;
+}
+
+.dashboard-right-panel {
+  flex: 1;
+}
+
+/* CollectionList styles */
+.collection-list-container {
+  width: 250px;
+}
+
+.collection-list-input {
+  width: 100%;
+  margin-bottom: 8px;
+}
+
+.collection-list-button {
+  width: 100%;
+}
+
+.collection-item {
+  cursor: pointer;
+  padding: 6px;
+}
+
+.collection-item-selected {
+  background: #eee;
+}
+
+/* LinkCreationForm styles */
+.link-creation-form {
+  margin-bottom: 20px;
+}
+
+.link-creation-input {
+  width: 300px;
+  margin-right: 10px;
+}
+
+/* LinkTable styles */
+.link-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.link-table-cell {
+  max-width: 300px;
+  word-break: break-all;
+  white-space: normal;
+}
+
+.link-status-badge {
+  padding: 4px 8px;
+  border-radius: 6px;
+}
+
+.link-status-active {
+  background: #d4edda;
+}
+
+.link-status-disabled {
+  background: #f8d7da;
+}
+
+.link-action-button {
+  margin-left: 5px;
+}
+
+/* PaginationControls styles */
+.pagination-container {
+  margin-top: 20px;
+}
+
+.pagination-info {
+  margin: 0 10px;
+}
